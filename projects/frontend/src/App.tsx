@@ -1,5 +1,6 @@
 import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate, Outlet } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { WalletProvider, useWallet } from './context/WalletContext';
 import { Landing } from './pages/Landing';
 import { Dashboard } from './pages/Dashboard';
@@ -65,6 +66,7 @@ export default function App() {
     <WalletProvider>
       <BrowserRouter>
         <AppContent />
+        <Analytics />
       </BrowserRouter>
     </WalletProvider>
   );
